@@ -1,16 +1,33 @@
 ## Hi there 👋
+# 👋 Hi, I'm Sangam Srivastav
 
-<!--
-**Sangam-Srivastav/Sangam-Srivastav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Data Analyst
+📊 Passionate about data, insights, and visualization
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+
+* Python
+* SQL
+* Pandas, NumPy
+* Power BI
+
+---
+
+## 📌 Projects
+
+* Netflix Data Analysis
+* Sales Dashboard
+
+---
+
+## 📫 Contact
+
+* LinkedIn: (add link)
+* Email: (add email)
+
+---
+
+⭐ Always learning and building.
+
